@@ -1,15 +1,5 @@
 [
   {
-    "eventTitle": "International Cricket",
-    "matchTime": "2026-12-13T14:30:00+06:00",
-    "team1Logo": "https://cdn.cricgo.pro/team/india/logo.webp",
-    "team2Logo": "https://cdn.cricgo.pro/team/sri-lanka/logo.webp",
-    "team1Title": "India",
-    "team2Title": "Sri Lanka",
-    "streamLink": "Willow (English),,https://playsza.ru/watch.php?id=willow<Capture>,)Star Sports 1 (English),,https://playsza.ru/watch.php?id=starsp1<Capture>,)Star Sports 1 Hindi (Hindi),,https://playsza.ru/watch.php?id=starsp3<Capture>,)Willow HD (English),,https://playsza.ru/watch.php?id=willowhd<Capture>,)Star Sports 1 Telugu (Telugu),,https://playsza.ru/watch.php?id=starsp1tel<Capture>,)Star Sports 1 Tamil (Tamil),,https://playsza.ru/watch.php?id=starsp1tam<Capture>,)CricLife 1 (English),,https://playsza.ru/watch.php?id=criclife1<Capture>",
-    "isHot": true
-  },
-  {
     "eventTitle": "BBL T20",
     "matchTime": "2026-12-21T14:15:00+06:00",
     "team1Logo": "https://cdn.cricgo.pro/league/bbl-t20/logo.webp",
